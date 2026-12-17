@@ -1,6 +1,6 @@
-# Freelatrack
-Sistema para controlar clientes, projetos e pagamentos de freelas.
+# FreelaTrack
+Sistema para controlar contas a pagar e a receber.
 ## Funcionalidades
 - Cadastro de contas a pagar e a receber
 - Alertas de contas vencendo
-- Relatorio de fluxo de caixa
+- Relatório de fluxo de caixa
